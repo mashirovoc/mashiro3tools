@@ -1,6 +1,7 @@
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Metadata } from "next";
+import Link from "next/link";
 import {
   IoChevronForwardOutline,
   IoDocumentTextOutline,
@@ -123,9 +124,12 @@ const DownloadsPage = () => {
                         ? "bg-primary text-primary-foreground"
                         : "bg-primary-foreground text-primary border border-slate-200"
                     }`}
+                    asChild
                   >
-                    <IoLogoWindows size={20} />
-                    ダウンロード {v.version}
+                    <Link href={v.downloadUrl}>
+                      <IoLogoWindows size={20} />
+                      ダウンロード {v.version}
+                    </Link>
                   </Button>
                 </div>
               </div>

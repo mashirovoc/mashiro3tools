@@ -36,6 +36,7 @@ export const metadata: Metadata = {
   },
   description: "ましろ㌠のの便利ツールです。",
 };
+
 export default function RootLayout({
   children,
 }: Readonly<{
