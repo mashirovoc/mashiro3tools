@@ -1,9 +1,9 @@
 import { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://www.mashiro3.com";
+  const baseUrl = "https://tool.mashiro3.com";
 
-  const routes = ["/", "/game", "/service"];
+  const routes = ["/", "/downloads"];
 
   return routes.map((route) => ({
     url: `${baseUrl}${route}`,
